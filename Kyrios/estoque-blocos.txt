@@ -1,0 +1,9 @@
+🇱🇻 Letônia (LV)
+📱💻 celular e pc: https://example.org/1/pc
+📺 televisão: https://example.org/1/tv
+🎯 direto: https://example.org/1/direto
+
+🇱🇻 Letônia (LV)
+📱💻 celular e pc: https://example.org/2/pc
+📺 televisão: https://example.org/2/tv
+🎯 direto: https://example.org/2/direto

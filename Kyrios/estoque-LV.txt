@@ -1,0 +1,2 @@
+LV-001|https://example.org/001/pc|https://example.org/001/tv|https://example.org/001/direto
+LV-002|https://example.org/002/pc|https://example.org/002/tv|https://example.org/002/direto

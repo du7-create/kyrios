@@ -1,0 +1,4 @@
+Este é o primeiro produto de exemplo.
+Ele pode ter mais de uma linha.
+
+Este é o segundo produto de exemplo.
